@@ -1,0 +1,34 @@
+*{
+   padding: 0; 
+   margin: 0;
+}
+header{
+background-color: beige;
+}
+
+nav{
+    
+    display:flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    padding: 8px 0;
+}
+.logo{
+    font-weight: bold;
+    font-size: 32px;
+
+}
+.logo-r {
+    color: #FD6E0A;
+}
+
+ul{
+   display:flex;
+    justify-content: space-between; 
+    list-style: none;
+    gap: 10px;
+}
+ul li a {
+    text-decoration: none;
+}
